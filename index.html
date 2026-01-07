@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 💬 نام سایت -->
+    <title>Professor VPN</title>
+
+    <!-- 💬 فونت آوسام -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* 🎨 رنگ‌بندی سفید سبز حرفه‌ای */
+        :root {
+            --main-green: #1abc9c;
+            --dark-green: #0e6655;
+            --light-bg: #f4fdfb;
+            --card-bg: #ffffff;
+        }
+
+        /* 🧱 تنظیمات پایه */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            background: var(--light-bg);
+            min-height: 100vh;
+            padding: 20px;
+            overflow-x: hidden;
+            color: #2c3e50;
+        }
+
+        /* 🌿 ذرات متحرک بهینه (کم‌مصرف) */
+        .particles {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            background: rgba(26,188,156,0.15);
+            border-radius: 50%;
+            animation: float 25s infinite linear;
+        }
+
+        @keyframes float {
+            from { transform: translateY(100vh); }
+            to { transform: translateY(-100vh); }
+        }
+
+        /* 💬 هدر */
+        header {
+            text-align: center;
+            padding: 40px 0;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            font-size: 3.2rem;
+            font-weight: bold;
+            color: var(--dark-green);
+        }
+
+        .tagline {
+            margin-top: 10px;
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        /* 🧩 محصولات */
+        .products-grid {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-title {
+            font-size: 1.4rem;
+            color: var(--dark-green);
+            margin-bottom: 15px;
+        }
+
+        .product-description {
+            font-size: 0.95rem;
+            line-height: 1.9;
+            color: #555;
+            flex-grow: 1;
+        }
+
+        .buy-btn {
+            margin-top: 25px;
+            text-align: center;
+            padding: 14px;
+            border-radius: 12px;
+            background: linear-gradient(45deg, var(--main-green), var(--dark-green));
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .buy-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* 👤 پنل کاربر */
+        .user-panel {
+            max-width: 900px;
+            margin: 70px auto 0;
+            background: white;
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+        }
+
+        .user-panel h2 {
+            color: var(--dark-green);
+            margin-bottom: 20px;
+        }
+
+        .panel-box {
+            background: #f9fdfc;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 15px;
+        }
+
+        /* 💬 تلگرام */
+        .telegram-float {
+            position: fixed;
+            bottom: 25px;
+            left: 25px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #0088cc, #2aabee);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 30px;
+            z-index: 999;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 70px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="particles"></div>
+
+<!-- 💬 تلگرام -->
+<a href="https://t.me/ID_AmiirAli" class="telegram-float">
+    <i class="fab fa-telegram-plane"></i>
+</a>
+
+<!-- 💬 هدر -->
+<header>
+    <div class="logo">Professor VPN</div>
+    <div class="tagline">پنل فروش حرفه‌ای فیلترشکن و کانفیگ اختصاصی</div>
+</header>
+
+<!-- 💬 محصولات -->
+<main class="products-grid">
+
+    <div class="product-card">
+        <h3 class="product-title">VPN نامحدود حرفه‌ای</h3>
+        <p class="product-description">
+            🔹 اتصال پایدار و امن  
+            🔹 مناسب تمام اپراتورها  
+            🔹 سرعت بالا  
+            🔹 پشتیبانی تلگرامی
+        </p>
+        <a href="https://t.me/ID_AmiirAli" class="buy-btn">پرداخت و خرید</a>
+    </div>
+
+    <div class="product-card">
+        <h3 class="product-title">کانفیگ اختصاصی V2Ray</h3>
+        <p class="product-description">
+            🔹 ضد فیلترینگ هوشمند  
+            🔹 مناسب موبایل و ویندوز  
+            🔹 تحویل آنی
+        </p>
+        <a href="https://t.me/ID_AmiirAli" class="buy-btn">پرداخت و دریافت</a>
+    </div>
+
+    <div class="product-card">
+        <h3 class="product-title">کانفیگ VIP گیمینگ</h3>
+        <p class="product-description">
+            🎮 پینگ پایین  
+            🎮 مناسب بازی آنلاین  
+            🎮 سرور پرقدرت
+        </p>
+        <a href="https://t.me/ID_AmiirAli" class="buy-btn">خرید VIP</a>
+    </div>
+
+</main>
+
+<!-- 👤 پنل کاربر -->
+<section class="user-panel">
+    <h2>پنل کاربری</h2>
+
+    <div class="panel-box">
+        👤 وضعیت حساب: <strong>مهمان</strong><br>
+        📦 سرویس‌های فعال: ندارد
+    </div>
+
+    <div class="panel-box">
+        برای خرید و فعال‌سازی سرویس، از طریق تلگرام اقدام نمایید.
+    </div>
+</section>
+
+<!-- 💬 فوتر -->
+<footer>
+    <p>© تمامی حقوق برای <strong>Professor VPN</strong> محفوظ است</p>
+    <p>پشتیبانی و پرداخت فقط از طریق تلگرام</p>
+</footer>
+
+<script>
+    // 💬 ذرات متحرک بهینه
+    document.addEventListener('DOMContentLoaded', () => {
+        const container = document.querySelector('.particles');
+        for (let i = 0; i < 14; i++) {
+            const p = document.createElement('div');
+            const size = Math.random() * 14 + 8;
+            p.className = 'particle';
+            p.style.width = size + 'px';
+            p.style.height = size + 'px';
+            p.style.left = Math.random() * 100 + '%';
+            p.style.animationDuration = (20 + Math.random() * 20) + 's';
+            container.appendChild(p);
+        }
+    });
+</script>
+
+</body>
+</html>
